@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">policecare</string>
+    <string name="title_activity_main">policecare</string>
+    <string name="package_name">com.actionhcare.policecare</string>
+    <string name="custom_url_scheme">com.actionhcare.policecare</string>
+</resources>

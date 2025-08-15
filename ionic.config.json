@@ -1,0 +1,7 @@
+{
+  "name": "policecare",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

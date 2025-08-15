@@ -1,0 +1,59 @@
+
+<ion-header no-border>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title><h2 class="page-title">Online Appointment</h2></ion-title>
+  </ion-toolbar>
+</ion-header>
+<div class="ion-page" id="filter">
+  <div class="searchbar">
+    <ion-searchbar (click)="SearchBar()"></ion-searchbar>
+  </div>
+  <ion-content>
+    <swiper-container [autoplay]="{delay: 3000,disableOnInteraction: false}" [loop]="true" [pagination]="true">
+      <swiper-slide><img src="assets/13.jpg" /></swiper-slide>
+    </swiper-container>
+  
+    <div class="grid">
+
+      <ion-row>
+        <!-- <ion-col>
+          <ion-card (click)="searchClinic()">
+            <ion-thumbnail slot="start">
+              <img src="https://img.icons8.com/color/96/000000/clinic.png">
+            </ion-thumbnail>
+            <h5>All Clinic</h5>
+          </ion-card>
+        </ion-col>
+        <ion-col>
+          <ion-card (click)="searchDoctor()">
+            <ion-thumbnail slot="start">
+              <img src="https://img.icons8.com/color/96/000000/medical-doctor.png">
+            </ion-thumbnail>
+            <h5>All Doctor</h5>
+          </ion-card>
+        </ion-col> -->
+
+        <ion-col *ngFor="let item of items">
+          <ion-card (click)="searchLink(item.speciality_id)">
+            <ion-thumbnail slot="start">
+              <img src="{{iconLink}}{{item.speciality_icon}}">
+            </ion-thumbnail>
+            <h5><ion-badge color="primary"></ion-badge> {{item.speciality_name}}</h5>
+          </ion-card>
+        </ion-col>
+
+      </ion-row>
+
+    </div>
+
+    <ion-fab vertical="bottom" horizontal="end" slot="fixed">
+      <ion-fab-button color="success" (click)="showMenu()">
+        <ion-icon name="color-filter"></ion-icon>
+      </ion-fab-button>
+    </ion-fab>
+
+  </ion-content>
+</div>
